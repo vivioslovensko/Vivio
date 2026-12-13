@@ -5740,11 +5740,11 @@
    "from": "2026-12-14",
    "to": "2026-12-20",
    "note": "štvrtý adventný víkend a vianočné koncerty",
-   "pick": "bb-vianocny-vlacik-a-tvorive-dielne-kremnica",
+   "pick": "bb-vianocny-vlacik-a-tvorive-dielne-kremnica-2",
    "pickNote": "vláčik s koledami ulicami Kremnice",
    "events": [
     {
-     "id": "bb-plstena-kabelka-kurz-banska-bystrica-2",
+     "id": "bb-plstena-kabelka-kurz-banska-bystrica-3",
      "title": "Plstená kabelka – kurz",
      "date": "2026-11-19",
      "end": "2026-12-17",
@@ -5758,7 +5758,7 @@
      "url": "https://www.ajdnes.sk/banska-bystrica/t46"
     },
     {
-     "id": "tn-atrio-vianoce-trencin-3",
+     "id": "tn-atrio-vianoce-trencin-4",
      "title": "Atrio Vianoce",
      "date": "2026-11-20",
      "end": "2026-12-20",
@@ -5772,7 +5772,7 @@
      "url": "https://www.ajdnes.sk/trenciansky-kraj/r1"
     },
     {
-     "id": "po-presovske-vianocne-trhy-presov-3",
+     "id": "po-presovske-vianocne-trhy-presov-4",
      "title": "Prešovské vianočné trhy",
      "date": "2026-11-25",
      "end": "2026-12-23",
@@ -5786,7 +5786,7 @@
      "url": "https://www.ajdnes.sk/presov/t1612"
     },
     {
-     "id": "ba-hlavny-vianocny-trh-adventny-blok-bratislava-3",
+     "id": "ba-hlavny-vianocny-trh-adventny-blok-bratislava-4",
      "title": "Hlavný vianočný trh – adventný blok",
      "date": "2026-11-26",
      "end": "2026-12-23",
@@ -5800,7 +5800,7 @@
      "url": "https://www.ajdnes.sk/bratislava/t187"
     },
     {
-     "id": "za-vianocne-trhy-v-ziline-zilina-3",
+     "id": "za-vianocne-trhy-v-ziline-zilina-4",
      "title": "Vianočné trhy v Žiline",
      "date": "2026-11-26",
      "end": "2026-12-31",
@@ -5814,7 +5814,7 @@
      "url": "https://www.ajdnes.sk/vianocne-trhy-v-ziline-2026/zilina/160885"
     },
     {
-     "id": "ba-vianocna-petrzalka-vianocne-trhy-bratislava-4",
+     "id": "ba-vianocna-petrzalka-vianocne-trhy-bratislava-5",
      "title": "Vianočná Petržalka – vianočné trhy",
      "date": "2026-11-27",
      "end": "2026-12-20",
@@ -5828,7 +5828,7 @@
      "url": "https://www.ajdnes.sk/bratislava/t187"
     },
     {
-     "id": "tt-adventne-trhy-v-trnave-trnava-2",
+     "id": "tt-adventne-trhy-v-trnave-trnava-3",
      "title": "Adventné trhy v Trnave",
      "date": "2026-11-27",
      "end": "2026-12-22",
@@ -5842,7 +5842,7 @@
      "url": "https://www.ajdnes.sk/adventne-trhy-v-trnave-2026/trnava/161450"
     },
     {
-     "id": "tn-caro-vianoc-pod-hradom-trencin-3",
+     "id": "tn-caro-vianoc-pod-hradom-trencin-4",
      "title": "Čaro Vianoc pod hradom",
      "date": "2026-11-27",
      "end": "2026-12-23",
@@ -5856,7 +5856,7 @@
      "url": "https://www.ajdnes.sk/caro-vianoc-pod-hradom-2026/trencin/161442"
     },
     {
-     "id": "nr-nitrianske-vianocne-mestecko-nitra",
+     "id": "nr-nitrianske-vianocne-mestecko-nitra-2",
      "title": "Nitrianske vianočné mestečko",
      "date": "2026-11-27",
      "end": "2026-12-23",
@@ -5870,7 +5870,7 @@
      "url": "https://www.ajdnes.sk/nitrianske-vianocne-mestecko-2026/nitra/161446"
     },
     {
-     "id": "nr-chrenovske-vianocne-trhy-nitra-3",
+     "id": "nr-chrenovske-vianocne-trhy-nitra-4",
      "title": "Chrenovské vianočné trhy",
      "date": "2026-11-27",
      "end": "2026-12-20",
@@ -5884,7 +5884,7 @@
      "url": "https://www.ajdnes.sk/chrenovske-vianocne-trhy-2026/nitra/161869"
     },
     {
-     "id": "bb-banskobystricke-vianoce-banska-bystrica-3",
+     "id": "bb-banskobystricke-vianoce-banska-bystrica-4",
      "title": "Banskobystrické Vianoce",
      "date": "2026-11-27",
      "end": "2026-12-27",
@@ -5898,7 +5898,7 @@
      "url": "https://www.ajdnes.sk/banska-bystrica/t46"
     },
     {
-     "id": "bb-zvolenska-zima-zvolen-3",
+     "id": "bb-zvolenska-zima-zvolen-4",
      "title": "Zvolenská zima",
      "date": "2026-11-27",
      "end": "2026-12-27",
@@ -5912,7 +5912,7 @@
      "url": "https://www.ajdnes.sk/banskobystricky-kraj/r2"
     },
     {
-     "id": "bb-vianocne-trhy-s-nasvietenym-viaduktom-telgart-4",
+     "id": "bb-vianocne-trhy-s-nasvietenym-viaduktom-telgart-5",
      "title": "Vianočné trhy s nasvieteným viaduktom",
      "date": "2026-11-27",
      "end": "2026-12-20",
@@ -5926,7 +5926,7 @@
      "url": "https://www.ajdnes.sk/banskobystricky-kraj/r2"
     },
     {
-     "id": "po-vianocne-trhy-vo-vranove-vranov-nad-toplou-3",
+     "id": "po-vianocne-trhy-vo-vranove-vranov-nad-toplou-4",
      "title": "Vianočné trhy vo Vranove",
      "date": "2026-11-27",
      "end": "2027-01-03",
@@ -5940,7 +5940,7 @@
      "url": "https://www.24hod.sk/vranov-nad-toplou-rozbieha-vianocne-pripravy-znamy-je-aj-termin-rozsvietenia-stromceka-cl834703.html"
     },
     {
-     "id": "ke-vianocne-trhy-pred-auparkom-kosice-2",
+     "id": "ke-vianocne-trhy-pred-auparkom-kosice-3",
      "title": "Vianočné trhy pred Auparkom",
      "date": "2026-11-27",
      "end": "2026-12-27",
@@ -5954,7 +5954,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "ke-carovne-vianoce-na-terase-kosice-3",
+     "id": "ke-carovne-vianoce-na-terase-kosice-4",
      "title": "Čarovné Vianoce na Terase",
      "date": "2026-11-27",
      "end": "2026-12-22",
@@ -5968,7 +5968,7 @@
      "url": "https://www.ajdnes.sk/carovne-vianoce-na-terase-2026/kosice/161864"
     },
     {
-     "id": "nr-zimne-namestie-nove-zamky-2",
+     "id": "nr-zimne-namestie-nove-zamky-3",
      "title": "Zimné námestie",
      "date": "2026-11-28",
      "end": "2026-12-28",
@@ -5982,7 +5982,7 @@
      "url": "https://www.ajdnes.sk/festivaly/c4"
     },
     {
-     "id": "nr-adventne-soboty-v-cloud-corner-komarno",
+     "id": "nr-adventne-soboty-v-cloud-corner-komarno-2",
      "title": "Adventné soboty v Cloud Corner",
      "date": "2026-11-28",
      "end": "2026-12-19",
@@ -5996,7 +5996,7 @@
      "url": "https://www.ajdnes.sk/silne-reci-v-sturove/sturovo/141025"
     },
     {
-     "id": "za-kysucke-vianoce-cadca-2",
+     "id": "za-kysucke-vianoce-cadca-3",
      "title": "Kysucké Vianoce",
      "date": "2026-11-28",
      "end": "2026-12-28",
@@ -6010,7 +6010,7 @@
      "url": "https://www.ajdnes.sk/top-podujatia"
     },
     {
-     "id": "po-vianocne-mestecko-v-hoteli-international-velka-lomnica",
+     "id": "po-vianocne-mestecko-v-hoteli-international-velka-lomnica-2",
      "title": "Vianočné mestečko v hoteli International",
      "date": "2026-11-28",
      "end": "2026-12-28",
@@ -6024,7 +6024,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "tn-vianocny-trh-v-starej-turej-stara-tura",
+     "id": "tn-vianocny-trh-v-starej-turej-stara-tura-2",
      "title": "Vianočný trh v Starej Turej",
      "date": "2026-11-29",
      "end": "2026-12-20",
@@ -6038,7 +6038,7 @@
      "url": "https://www.ajdnes.sk/2.12.2026"
     },
     {
-     "id": "nr-adventne-nedele-v-sali-sala",
+     "id": "nr-adventne-nedele-v-sali-sala-2",
      "title": "Adventné nedele v Šali",
      "date": "2026-11-29",
      "end": "2026-12-20",
@@ -6052,7 +6052,7 @@
      "url": "https://www.ajdnes.sk/2.12.2026"
     },
     {
-     "id": "tt-mestska-veza-s-lampasom-trnava",
+     "id": "tt-mestska-veza-s-lampasom-trnava-2",
      "title": "Mestská veža s lampášom",
      "date": "2026-12-01",
      "end": "2026-12-16",
@@ -6066,7 +6066,7 @@
      "url": "https://www.ajdnes.sk/trnava/t2559"
     },
     {
-     "id": "za-vianocny-program-v-martine-martin-2",
+     "id": "za-vianocny-program-v-martine-martin-3",
      "title": "Vianočný program v Martine",
      "date": "2026-12-01",
      "end": "2026-12-31",
@@ -6080,7 +6080,7 @@
      "url": "https://www.ajdnes.sk/zilinsky-kraj/r5"
     },
     {
-     "id": "ke-kosicke-rozpravkove-vianoce-kosice-2",
+     "id": "ke-kosicke-rozpravkove-vianoce-kosice-3",
      "title": "Košické rozprávkové Vianoce",
      "date": "2026-12-01",
      "end": "2026-12-31",
@@ -6094,7 +6094,7 @@
      "url": "https://kamna.sk/vianocne-trhy/kosice/"
     },
     {
-     "id": "bb-vianocna-detva-detva-2",
+     "id": "bb-vianocna-detva-detva-3",
      "title": "Vianočná Detva",
      "date": "2026-12-03",
      "end": "2027-01-03",
@@ -6108,7 +6108,7 @@
      "url": "https://www.ajdnes.sk/top-podujatia"
     },
     {
-     "id": "za-rajecke-vianoce-rajec-2",
+     "id": "za-rajecke-vianoce-rajec-3",
      "title": "Rajecké Vianoce",
      "date": "2026-12-05",
      "end": "2026-12-20",
@@ -6122,7 +6122,7 @@
      "url": "https://www.ajdnes.sk/zilinsky-kraj/r5"
     },
     {
-     "id": "po-vianocne-trhy-hrebienok-vysoke-tatry-3",
+     "id": "po-vianocne-trhy-hrebienok-vysoke-tatry-4",
      "title": "Vianočné trhy Hrebienok",
      "date": "2026-12-05",
      "end": "2027-01-05",
@@ -6136,7 +6136,7 @@
      "url": "https://www.ajdnes.sk/vianocne-trhy-hrebienok-2026/vysoke-tatry/161708"
     },
     {
-     "id": "nr-vystava-ikony-sv-mikulasa-nitra",
+     "id": "nr-vystava-ikony-sv-mikulasa-nitra-2",
      "title": "Výstava ikony sv. Mikuláša",
      "date": "2026-12-06",
      "end": "2027-01-05",
@@ -6150,7 +6150,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "za-ruzomberske-vianoce-predvianocny-trh-ruzomberok-2",
+     "id": "za-ruzomberske-vianoce-predvianocny-trh-ruzomberok-3",
      "title": "Ružomberské Vianoce – predvianočný trh",
      "date": "2026-12-11",
      "end": "2026-12-23",
@@ -6164,7 +6164,7 @@
      "url": "https://www.ajdnes.sk/top-podujatia"
     },
     {
-     "id": "po-xxiii-tradicny-vianocny-jarmok-v-poprade-poprad-2",
+     "id": "po-xxiii-tradicny-vianocny-jarmok-v-poprade-poprad-3",
      "title": "XXIII. Tradičný vianočný jarmok v Poprade",
      "date": "2026-12-11",
      "end": "2026-12-20",
@@ -6178,7 +6178,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "tn-vianocne-trhy-v-prievidzi-prievidza-2",
+     "id": "tn-vianocne-trhy-v-prievidzi-prievidza-3",
      "title": "Vianočné trhy v Prievidzi",
      "date": "2026-12-13",
      "end": "2026-12-23",
@@ -6192,7 +6192,7 @@
      "url": "https://www.ajdnes.sk/prievidza/t1686"
     },
     {
-     "id": "ba-vianocny-koncert-pocta-whitney-houston-bratislava",
+     "id": "ba-vianocny-koncert-pocta-whitney-houston-bratislava-2",
      "title": "Vianočný koncert – Pocta Whitney Houston",
      "date": "2026-12-14",
      "time": "",
@@ -6205,7 +6205,7 @@
      "url": "https://www.ajdnes.sk/bratislava/t187"
     },
     {
-     "id": "ba-knizne-kvir-kamosenie-bratislava",
+     "id": "ba-knizne-kvir-kamosenie-bratislava-2",
      "title": "Knižné kvír kamošenie",
      "date": "2026-12-14",
      "time": "",
@@ -6218,7 +6218,7 @@
      "url": "https://www.ajdnes.sk/bratislava/t187"
     },
     {
-     "id": "tn-jozef-holly-piano-show-prievidza",
+     "id": "tn-jozef-holly-piano-show-prievidza-2",
      "title": "Jozef Holly Piano Show",
      "date": "2026-12-14",
      "time": "",
@@ -6231,7 +6231,7 @@
      "url": "https://www.ajdnes.sk/prievidza/t1686"
     },
     {
-     "id": "nr-najkrajsie-vianoce-s-kollarovcami-nitra",
+     "id": "nr-najkrajsie-vianoce-s-kollarovcami-nitra-2",
      "title": "Najkrajšie Vianoce s Kollárovcami",
      "date": "2026-12-14",
      "time": "",
@@ -6244,7 +6244,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "bb-vianocne-koncerty-zuzany-maurery-banska-bystrica-2",
+     "id": "bb-vianocne-koncerty-zuzany-maurery-banska-bystrica-3",
      "title": "Vianočné koncerty Zuzany Mauréry",
      "date": "2026-12-14",
      "time": "",
@@ -6257,7 +6257,7 @@
      "url": "https://www.ajdnes.sk/koncerty/banska-bystrica/c20-t46"
     },
     {
-     "id": "po-vianoce-so-sarisancekom-a-ja-vam-vincuje-presov",
+     "id": "po-vianoce-so-sarisancekom-a-ja-vam-vincuje-presov-2",
      "title": "Vianoce so Šarišančekom – „A ja vam vinčujem…“",
      "date": "2026-12-14",
      "time": "",
@@ -6270,7 +6270,7 @@
      "url": "https://www.ajdnes.sk/presov/t1612"
     },
     {
-     "id": "ke-luskacik-kosice",
+     "id": "ke-luskacik-kosice-2",
      "title": "Luskáčik",
      "date": "2026-12-15",
      "time": "19:00",
@@ -6283,7 +6283,7 @@
      "url": "https://www.sdke.sk/sk/divadlo/program"
     },
     {
-     "id": "tt-filip-jancik-dokonale-vianoce-piestany",
+     "id": "tt-filip-jancik-dokonale-vianoce-piestany-2",
      "title": "Filip Jančík – Dokonalé Vianoce",
      "date": "2026-12-15",
      "time": "",
@@ -6296,7 +6296,7 @@
      "url": "https://www.ajdnes.sk/piestany/t1464"
     },
     {
-     "id": "tn-rollandaci3jo-srdce-vychodu-tour-trencin",
+     "id": "tn-rollandaci3jo-srdce-vychodu-tour-trencin-2",
      "title": "RoLLanďaci3JO – Srdce východu tour",
      "date": "2026-12-15",
      "time": "",
@@ -6309,7 +6309,7 @@
      "url": "https://www.ajdnes.sk/koncerty/trencin/c20-t2519"
     },
     {
-     "id": "nr-vianocne-koncerty-fragile-robo-opatovsky-nitra",
+     "id": "nr-vianocne-koncerty-fragile-robo-opatovsky-nitra-2",
      "title": "Vianočné koncerty Fragile & Robo Opatovský",
      "date": "2026-12-15",
      "time": "",
@@ -6322,7 +6322,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "nr-david-ellefson-bass-warrior-tour-nitra",
+     "id": "nr-david-ellefson-bass-warrior-tour-nitra-2",
      "title": "David Ellefson – Bass Warrior Tour",
      "date": "2026-12-15",
      "time": "",
@@ -6335,7 +6335,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "ke-adam-durica-akusticke-turne-kosice",
+     "id": "ke-adam-durica-akusticke-turne-kosice-2",
      "title": "Adam Ďurica – akustické turné",
      "date": "2026-12-15",
      "time": "",
@@ -6348,7 +6348,7 @@
      "url": "https://www.ajdnes.sk/koncerty/kosicky-kraj/c20-r7"
     },
     {
-     "id": "ba-vianocne-mecheche-bratislava",
+     "id": "ba-vianocne-mecheche-bratislava-2",
      "title": "Vianočné mecheche",
      "date": "2026-12-15",
      "time": "",
@@ -6361,7 +6361,7 @@
      "url": "https://www.ajdnes.sk/bratislava/t187"
     },
     {
-     "id": "ke-nabucco-kosice",
+     "id": "ke-nabucco-kosice-2",
      "title": "Nabucco",
      "date": "2026-12-16",
      "time": "19:00",
@@ -6374,7 +6374,7 @@
      "url": "https://www.sdke.sk/sk/divadlo/program"
     },
     {
-     "id": "ba-slovenske-ladove-kralovstvo-bratislava",
+     "id": "ba-slovenske-ladove-kralovstvo-bratislava-2",
      "title": "Slovenské ľadové kráľovstvo",
      "date": "2026-12-16",
      "time": "",
@@ -6387,7 +6387,7 @@
      "url": "https://www.ajdnes.sk/pre-deti/bratislavsky-kraj/c22-r4"
     },
     {
-     "id": "ba-smejko-a-tanculienka-najkrajsie-vianoce-bratislava",
+     "id": "ba-smejko-a-tanculienka-najkrajsie-vianoce-bratislava-2",
      "title": "Smejko a Tanculienka – Najkrajšie Vianoce",
      "date": "2026-12-16",
      "time": "",
@@ -6400,7 +6400,7 @@
      "url": "https://www.ajdnes.sk/pre-deti/bratislavsky-kraj/c22-r4"
     },
     {
-     "id": "ba-peta-polnisova-evelyn-inzinierky-lasky-bratislava",
+     "id": "ba-peta-polnisova-evelyn-inzinierky-lasky-bratislava-2",
      "title": "Peťa Polnišová & Evelyn: Inžinierky lásky",
      "date": "2026-12-16",
      "time": "",
@@ -6413,7 +6413,7 @@
      "url": "https://www.ajdnes.sk/kultura/7.12.2026/bratislavsky-kraj/c8-r4"
     },
     {
-     "id": "ba-milos-bihary-kuzlo-vianoc-bratislava",
+     "id": "ba-milos-bihary-kuzlo-vianoc-bratislava-2",
      "title": "Miloš Biháry – Kúzlo Vianoc",
      "date": "2026-12-16",
      "time": "",
@@ -6426,7 +6426,7 @@
      "url": "https://www.ajdnes.sk/kultura/7.12.2026/bratislavsky-kraj/c8-r4"
     },
     {
-     "id": "tt-stedruj-stefan-stec-fajta-trnava-2",
+     "id": "tt-stedruj-stefan-stec-fajta-trnava-3",
      "title": "Štedruj: Štefan Štec & Fajta",
      "date": "2026-12-16",
      "time": "",
@@ -6439,7 +6439,7 @@
      "url": "https://www.ajdnes.sk/trnava/t2559"
     },
     {
-     "id": "tt-simona-ticha-noc-sered",
+     "id": "tt-simona-ticha-noc-sered-2",
      "title": "Simona – Tichá noc",
      "date": "2026-12-16",
      "time": "",
@@ -6452,7 +6452,7 @@
      "url": "https://www.ajdnes.sk/trnavsky-kraj/r6"
     },
     {
-     "id": "tt-koncert-frantiska-nedveda-ml-skalica",
+     "id": "tt-koncert-frantiska-nedveda-ml-skalica-2",
      "title": "Koncert Františka Nedvěda ml.",
      "date": "2026-12-16",
      "time": "",
@@ -6465,7 +6465,7 @@
      "url": "https://www.ajdnes.sk/koncerty/trnavsky-kraj/c20-r6"
     },
     {
-     "id": "tn-vianocny-gala-balet-trencin",
+     "id": "tn-vianocny-gala-balet-trencin-2",
      "title": "Vianočný Gala Balet",
      "date": "2026-12-16",
      "time": "",
@@ -6478,7 +6478,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "tn-preco-uz-nepisem-jeziskovi-trencin",
+     "id": "tn-preco-uz-nepisem-jeziskovi-trencin-2",
      "title": "Prečo už nepíšem Ježiškovi",
      "date": "2026-12-16",
      "time": "",
@@ -6491,7 +6491,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "nr-eva-pavlikova-band-vianocny-sansonovy-ko-sala",
+     "id": "nr-eva-pavlikova-band-vianocny-sansonovy-ko-sala-2",
      "title": "Eva Pavlíková & Band – vianočný šansónový koncert",
      "date": "2026-12-16",
      "time": "",
@@ -6504,7 +6504,7 @@
      "url": "https://www.ajdnes.sk/koncerty/19.11.2026/nitriansky-kraj/c20-r8"
     },
     {
-     "id": "za-rockove-balady-pri-svieckach-zilina",
+     "id": "za-rockove-balady-pri-svieckach-zilina-2",
      "title": "Rockové balady pri sviečkach",
      "date": "2026-12-16",
      "time": "",
@@ -6517,7 +6517,7 @@
      "url": "https://www.ajdnes.sk/zilina/t2926"
     },
     {
-     "id": "bb-filip-jancik-dokonale-vianoce-lucenec",
+     "id": "bb-filip-jancik-dokonale-vianoce-lucenec-2",
      "title": "Filip Jančík – Dokonalé Vianoce",
      "date": "2026-12-16",
      "time": "",
@@ -6530,7 +6530,7 @@
      "url": "https://www.ajdnes.sk/lucenec/t1006"
     },
     {
-     "id": "bb-hrdza-vianocny-koncert-lucenec",
+     "id": "bb-hrdza-vianocny-koncert-lucenec-2",
      "title": "Hrdza – vianočný koncert",
      "date": "2026-12-16",
      "time": "",
@@ -6543,7 +6543,7 @@
      "url": "https://www.ajdnes.sk/lucenec/t1006"
     },
     {
-     "id": "po-ciganski-diabli-vianocny-koncert-kezmarok",
+     "id": "po-ciganski-diabli-vianocny-koncert-kezmarok-2",
      "title": "Cigánski diabli – vianočný koncert",
      "date": "2026-12-16",
      "time": "",
@@ -6556,7 +6556,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "po-vianocna-janais-snina",
+     "id": "po-vianocna-janais-snina-2",
      "title": "Vianočná Janais",
      "date": "2026-12-16",
      "time": "",
@@ -6569,7 +6569,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "ke-najkrajsie-vianoce-s-kollarovcami-kosice",
+     "id": "ke-najkrajsie-vianoce-s-kollarovcami-kosice-2",
      "title": "Najkrajšie Vianoce s Kollárovcami",
      "date": "2026-12-16",
      "time": "",
@@ -6582,7 +6582,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "ke-fragile-vianocne-koncerty-kosice",
+     "id": "ke-fragile-vianocne-koncerty-kosice-2",
      "title": "Fragile – vianočné koncerty",
      "date": "2026-12-16",
      "time": "",
@@ -6595,7 +6595,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "ke-kejazz-6-shorter-edition-kosice",
+     "id": "ke-kejazz-6-shorter-edition-kosice-2",
      "title": "KeJazz 6: Shorter Edition",
      "date": "2026-12-16",
      "time": "",
@@ -6608,7 +6608,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "ke-ujo-lubo-na-terase-kosice",
+     "id": "ke-ujo-lubo-na-terase-kosice-2",
      "title": "Ujo Ľubo na Terase",
      "date": "2026-12-16",
      "time": "",
@@ -6621,7 +6621,7 @@
      "url": "https://www.ajdnes.sk/carovne-vianoce-na-terase-2026/kosice/161864"
     },
     {
-     "id": "ke-staromestsky-vianocny-dom-kosice",
+     "id": "ke-staromestsky-vianocny-dom-kosice-2",
      "title": "Staromestský vianočný dom",
      "date": "2026-12-17",
      "time": "17:00",
@@ -6634,7 +6634,7 @@
      "url": "https://static.kosice.sk/files/manual/noviny/vianoce2026_program.pdf"
     },
     {
-     "id": "ke-ciganski-diabli-vianocny-koncert-kosice",
+     "id": "ke-ciganski-diabli-vianocny-koncert-kosice-2",
      "title": "Cigánski diabli – vianočný koncert",
      "date": "2026-12-17",
      "time": "18:00",
@@ -6647,7 +6647,7 @@
      "url": "https://www.livemusic.sk/koncerty-kosice"
     },
     {
-     "id": "ke-bach-a-hlasy-vianoc-kosice",
+     "id": "ke-bach-a-hlasy-vianoc-kosice-2",
      "title": "Bach a hlasy Vianoc",
      "date": "2026-12-17",
      "time": "19:00",
@@ -6660,7 +6660,7 @@
      "url": "https://www.sfk.sk/"
     },
     {
-     "id": "ba-temne-kecy-bratislava",
+     "id": "ba-temne-kecy-bratislava-2",
      "title": "Temné kecy",
      "date": "2026-12-17",
      "time": "",
@@ -6673,7 +6673,7 @@
      "url": "https://www.ajdnes.sk/kultura/7.12.2026/bratislavsky-kraj/c8-r4"
     },
     {
-     "id": "ba-koleda-s-veronikou-rabada-bratislava",
+     "id": "ba-koleda-s-veronikou-rabada-bratislava-2",
      "title": "Koleda s Veronikou Rabada",
      "date": "2026-12-17",
      "time": "",
@@ -6686,7 +6686,7 @@
      "url": "https://www.ajdnes.sk/kam-v-bratislave/9.12.2026/c27"
     },
     {
-     "id": "ba-desmod-skoro-akustik-tur-bratislava",
+     "id": "ba-desmod-skoro-akustik-tur-bratislava-2",
      "title": "DESMOD – Skoro akustik túr",
      "date": "2026-12-17",
      "end": "2026-12-18",
@@ -6700,7 +6700,7 @@
      "url": "https://www.ajdnes.sk/kam-v-bratislave/9.12.2026/c27"
     },
     {
-     "id": "tt-na-vianoce-patrime-k-sebe-tour-trnava",
+     "id": "tt-na-vianoce-patrime-k-sebe-tour-trnava-2",
      "title": "Na Vianoce patríme k sebe tour",
      "date": "2026-12-17",
      "time": "",
@@ -6713,7 +6713,7 @@
      "url": "https://www.ajdnes.sk/trnava/t2559"
     },
     {
-     "id": "tt-jozef-holly-piano-show-piestany",
+     "id": "tt-jozef-holly-piano-show-piestany-2",
      "title": "Jozef Holly Piano Show",
      "date": "2026-12-17",
      "time": "",
@@ -6726,7 +6726,7 @@
      "url": "https://www.ajdnes.sk/piestany/t1464"
     },
     {
-     "id": "tn-slovenska-hudba-v-kontexte-europskej-tvo-trencin",
+     "id": "tn-slovenska-hudba-v-kontexte-europskej-tvo-trencin-2",
      "title": "Slovenská hudba v kontexte európskej tvorby",
      "date": "2026-12-17",
      "time": "",
@@ -6739,7 +6739,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "tn-o-architekture-so-zlym-pr-trencin",
+     "id": "tn-o-architekture-so-zlym-pr-trencin-2",
      "title": "O architektúre so zlým PR",
      "date": "2026-12-17",
      "time": "",
@@ -6752,7 +6752,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "nr-nitradog-christmas-cup-nitra",
+     "id": "nr-nitradog-christmas-cup-nitra-2",
      "title": "Nitradog Christmas Cup",
      "date": "2026-12-17",
      "end": "2026-12-20",
@@ -6766,7 +6766,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "za-simona-ticha-noc-zilina",
+     "id": "za-simona-ticha-noc-zilina-2",
      "title": "Simona – Tichá noc",
      "date": "2026-12-17",
      "time": "",
@@ -6779,7 +6779,7 @@
      "url": "https://www.ajdnes.sk/zilina/t2926"
     },
     {
-     "id": "za-filip-jancik-dokonale-vianoce-zilina",
+     "id": "za-filip-jancik-dokonale-vianoce-zilina-2",
      "title": "Filip Jančík – Dokonalé Vianoce",
      "date": "2026-12-17",
      "time": "",
@@ -6792,7 +6792,7 @@
      "url": "https://www.ajdnes.sk/zilina/t2926"
     },
     {
-     "id": "bb-slager-parada-banska-bystrica",
+     "id": "bb-slager-parada-banska-bystrica-2",
      "title": "Šláger paráda",
      "date": "2026-12-17",
      "time": "",
@@ -6805,7 +6805,7 @@
      "url": "https://www.ajdnes.sk/koncerty/banska-bystrica/c20-t46"
     },
     {
-     "id": "bb-posledny-stvrtok-stand-up-comedy-open-mi-banska-bystrica",
+     "id": "bb-posledny-stvrtok-stand-up-comedy-open-mi-banska-bystrica-2",
      "title": "Posledný štvrtok – stand-up comedy + open mic",
      "date": "2026-12-17",
      "time": "",
@@ -6818,7 +6818,7 @@
      "url": "https://www.ajdnes.sk/banska-bystrica/t46"
     },
     {
-     "id": "ke-stefan-stec-s-fajtou-stedruj-kosice",
+     "id": "ke-stefan-stec-s-fajtou-stedruj-kosice-2",
      "title": "Štefan Štec s Fajtou – Štedruj",
      "date": "2026-12-17",
      "time": "",
@@ -6831,7 +6831,7 @@
      "url": "https://www.ajdnes.sk/koncerty/kosicky-kraj/c20-r7"
     },
     {
-     "id": "ke-meowlau-eduv-syn-kosice",
+     "id": "ke-meowlau-eduv-syn-kosice-2",
      "title": "Meowlau + Edúv Syn",
      "date": "2026-12-17",
      "time": "",
@@ -6844,7 +6844,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "tt-vianocne-trhy-v-skalici-skalica-4",
+     "id": "tt-vianocne-trhy-v-skalici-skalica-5",
      "title": "Vianočné trhy v Skalici",
      "date": "2026-12-18",
      "time": "",
@@ -6857,7 +6857,7 @@
      "url": "https://www.ajdnes.sk/trnavsky-kraj/r6"
     },
     {
-     "id": "tt-szinetar-dora-50-vianoce-dunajska-streda",
+     "id": "tt-szinetar-dora-50-vianoce-dunajska-streda-2",
      "title": "Szinetár Dóra 50 – Vianoce",
      "date": "2026-12-18",
      "time": "",
@@ -6870,7 +6870,7 @@
      "url": "https://www.ajdnes.sk/dunajska-streda/t293"
     },
     {
-     "id": "tt-seredske-vianoce-sered",
+     "id": "tt-seredske-vianoce-sered-2",
      "title": "Seredské Vianoce",
      "date": "2026-12-18",
      "end": "2026-12-19",
@@ -6884,7 +6884,7 @@
      "url": "https://www.ajdnes.sk/trnavsky-kraj/r6"
     },
     {
-     "id": "tt-stredoveke-adventne-trhy-trnava",
+     "id": "tt-stredoveke-adventne-trhy-trnava-2",
      "title": "Stredoveké adventné trhy",
      "date": "2026-12-18",
      "end": "2026-12-20",
@@ -6898,7 +6898,7 @@
      "url": "https://www.ajdnes.sk/trnava/t2559"
     },
     {
-     "id": "tn-deadred-showcase-trencin",
+     "id": "tn-deadred-showcase-trencin-2",
      "title": "Deadred Showcase",
      "date": "2026-12-18",
      "end": "2026-12-19",
@@ -6912,7 +6912,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "tn-kviz-pre-deti-harry-potter-trencin",
+     "id": "tn-kviz-pre-deti-harry-potter-trencin-2",
      "title": "Kvíz pre deti: Harry Potter",
      "date": "2026-12-18",
      "time": "",
@@ -6925,7 +6925,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "tn-the-duchon-s-2-trencin",
+     "id": "tn-the-duchon-s-2-trencin-2",
      "title": "The Duchon's 2",
      "date": "2026-12-18",
      "time": "",
@@ -6938,7 +6938,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "nr-na-vianoce-patrime-k-sebe-tour-nitra",
+     "id": "nr-na-vianoce-patrime-k-sebe-tour-nitra-2",
      "title": "Na Vianoce patríme k sebe tour",
      "date": "2026-12-18",
      "time": "",
@@ -6951,7 +6951,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "nr-koleda-s-veronikou-rabada-nitra",
+     "id": "nr-koleda-s-veronikou-rabada-nitra-2",
      "title": "Koleda s Veronikou Rabada",
      "date": "2026-12-18",
      "time": "",
@@ -6964,7 +6964,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "za-hudba-z-marsu-zilina",
+     "id": "za-hudba-z-marsu-zilina-2",
      "title": "Hudba z Marsu",
      "date": "2026-12-18",
      "time": "",
@@ -6977,7 +6977,7 @@
      "url": "https://www.ajdnes.sk/zilina/t2926"
     },
     {
-     "id": "bb-folkove-vianoce-brezno",
+     "id": "bb-folkove-vianoce-brezno-2",
      "title": "Folkové Vianoce",
      "date": "2026-12-18",
      "end": "2026-12-19",
@@ -6991,7 +6991,7 @@
      "url": "https://www.ajdnes.sk/predajna/t223"
     },
     {
-     "id": "bb-vianoce-v-kremnici-kremnica",
+     "id": "bb-vianoce-v-kremnici-kremnica-2",
      "title": "Vianoce v Kremnici",
      "date": "2026-12-18",
      "end": "2026-12-20",
@@ -7005,7 +7005,7 @@
      "url": "https://www.noviny.sk/slovensko/banska-bystrica/1297639-kremnica-vianocne-trhy-skalka-otvorenie-zimnej-sezony-december-2026"
     },
     {
-     "id": "po-burza-starozitnosti-a-kuriozit-presov",
+     "id": "po-burza-starozitnosti-a-kuriozit-presov-2",
      "title": "Burza starožitností a kuriozít",
      "date": "2026-12-18",
      "time": "",
@@ -7018,7 +7018,7 @@
      "url": "https://www.ajdnes.sk/presov/t1612"
     },
     {
-     "id": "ke-premiera-filmu-velky-pribeh-malej-zelezn-kosice",
+     "id": "ke-premiera-filmu-velky-pribeh-malej-zelezn-kosice-2",
      "title": "Premiéra filmu Veľký príbeh malej železnice",
      "date": "2026-12-18",
      "time": "",
@@ -7031,7 +7031,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "ke-meky-zbirka-revival-na-terase-kosice",
+     "id": "ke-meky-zbirka-revival-na-terase-kosice-2",
      "title": "Meky Žbirka Revival na Terase",
      "date": "2026-12-18",
      "time": "",
@@ -7044,7 +7044,7 @@
      "url": "https://www.ajdnes.sk/carovne-vianoce-na-terase-2026/kosice/161864"
     },
     {
-     "id": "ke-etterna-mndream-demeted-kosice",
+     "id": "ke-etterna-mndream-demeted-kosice-2",
      "title": "Etterna, Mønødream, Demeted",
      "date": "2026-12-18",
      "time": "",
@@ -7057,7 +7057,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "bb-otvorenie-zimnej-sezony-na-skalke-kremnica",
+     "id": "bb-otvorenie-zimnej-sezony-na-skalke-kremnica-2",
      "title": "Otvorenie zimnej sezóny na Skalke",
      "date": "2026-12-19",
      "time": "10:00",
@@ -7070,7 +7070,7 @@
      "url": "https://www.noviny.sk/slovensko/banska-bystrica/1297639-kremnica-vianocne-trhy-skalka-otvorenie-zimnej-sezony-december-2026"
     },
     {
-     "id": "ba-vianocne-disko-mira-jarosa-bratislava",
+     "id": "ba-vianocne-disko-mira-jarosa-bratislava-2",
      "title": "Vianočné disko Mira Jaroša",
      "date": "2026-12-19",
      "time": "11:00",
@@ -7083,7 +7083,7 @@
      "url": "https://www.ajdnes.sk/19.12.2026/bratislavsky-kraj/r4"
     },
     {
-     "id": "bb-vianocny-vlacik-a-tvorive-dielne-kremnica",
+     "id": "bb-vianocny-vlacik-a-tvorive-dielne-kremnica-2",
      "title": "Vianočný vláčik a tvorivé dielne",
      "date": "2026-12-19",
      "time": "13:00",
@@ -7092,11 +7092,11 @@
      "kraj": "BB",
      "cat": "rodina",
      "size": "mala",
-     "desc": "Od 13:00 do 18:00 jazdí mestom vianočný vláčik s koledami, do 16:30 sú tvorivé dielne.",
+     "desc": "Od 13:00 do 18:00 jazdí mestom vianočný vláčik s koledami, miesta treba vopred rezervovať. Do 16:30 sú vo Františkánskom kláštore tvorivé dielne: sviečky z včelieho vosku, oblátky a medovníky.",
      "url": "https://www.noviny.sk/slovensko/banska-bystrica/1297639-kremnica-vianocne-trhy-skalka-otvorenie-zimnej-sezony-december-2026"
     },
     {
-     "id": "ke-tahanovske-vianoce-so-smokie-revival-kosice",
+     "id": "ke-tahanovske-vianoce-so-smokie-revival-kosice-2",
      "title": "Ťahanovské Vianoce so Smokie revival",
      "date": "2026-12-19",
      "time": "17:00",
@@ -7109,7 +7109,7 @@
      "url": "https://static.kosice.sk/files/manual/noviny/vianoce2026_program.pdf"
     },
     {
-     "id": "ke-vianoce-su-rybovka-kosice",
+     "id": "ke-vianoce-su-rybovka-kosice-2",
      "title": "Vianoce sú Rybovka",
      "date": "2026-12-19",
      "end": "2026-12-20",
@@ -7123,7 +7123,7 @@
      "url": "https://www.kosicego.sk/podujatia-v-kosiciach-vianoce-silvester-2026/"
     },
     {
-     "id": "ba-separ-raphael-monarchia-tour-bratislava",
+     "id": "ba-separ-raphael-monarchia-tour-bratislava-2",
      "title": "Separ & Raphael – Monarchia tour",
      "date": "2026-12-19",
      "time": "",
@@ -7136,7 +7136,7 @@
      "url": "https://www.ajdnes.sk/19.12.2026/bratislavsky-kraj/r4"
     },
     {
-     "id": "ba-rytmus-50-oslava-50-narodenin-bratislava",
+     "id": "ba-rytmus-50-oslava-50-narodenin-bratislava-2",
      "title": "Rytmus 50 – oslava 50. narodenín",
      "date": "2026-12-19",
      "time": "",
@@ -7149,7 +7149,7 @@
      "url": "https://www.ajdnes.sk/19.12.2026/bratislavsky-kraj/r4"
     },
     {
-     "id": "ba-hans-zimmer-hudba-pri-svieckach-bratislava",
+     "id": "ba-hans-zimmer-hudba-pri-svieckach-bratislava-2",
      "title": "Hans Zimmer – hudba pri sviečkach",
      "date": "2026-12-19",
      "time": "",
@@ -7162,7 +7162,7 @@
      "url": "https://www.ajdnes.sk/19.12.2026/bratislavsky-kraj/r4"
     },
     {
-     "id": "tt-vianocne-trhy-v-piestanoch-alan-murin-piestany",
+     "id": "tt-vianocne-trhy-v-piestanoch-alan-murin-piestany-2",
      "title": "Vianočné trhy v Piešťanoch – Alan Murin",
      "date": "2026-12-19",
      "time": "",
@@ -7175,7 +7175,7 @@
      "url": "https://www.ajdnes.sk/trnavsky-kraj/r6"
     },
     {
-     "id": "tt-advent-a-vianoce-v-zavare-katka-koscova-zavar",
+     "id": "tt-advent-a-vianoce-v-zavare-katka-koscova-zavar-2",
      "title": "Advent a Vianoce v Zavare – Katka Koščová",
      "date": "2026-12-19",
      "time": "",
@@ -7188,7 +7188,7 @@
      "url": "https://www.ajdnes.sk/trnavsky-kraj/r6"
     },
     {
-     "id": "tn-z-nasej-kuchyne-hojne-pozehnanie-vam-nes-trencin",
+     "id": "tn-z-nasej-kuchyne-hojne-pozehnanie-vam-nes-trencin-2",
      "title": "Z našej kuchyne – Hojné požehnanie Vám nesieme",
      "date": "2026-12-19",
      "time": "",
@@ -7201,7 +7201,7 @@
      "url": "https://www.ajdnes.sk/koncerty/trencin/c20-t2519"
     },
     {
-     "id": "tn-horkyze-slize-trencin",
+     "id": "tn-horkyze-slize-trencin-2",
      "title": "Horkýže Slíže",
      "date": "2026-12-19",
      "time": "",
@@ -7214,7 +7214,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "tn-vianocny-koncert-evy-pieronovej-trencin",
+     "id": "tn-vianocny-koncert-evy-pieronovej-trencin-2",
      "title": "Vianočný koncert Evy Pieronovej",
      "date": "2026-12-19",
      "time": "",
@@ -7227,7 +7227,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "tn-christmas-dnb-rave-fms-trencin",
+     "id": "tn-christmas-dnb-rave-fms-trencin-2",
      "title": "Christmas DnB Rave: FMS",
      "date": "2026-12-19",
      "time": "",
@@ -7240,7 +7240,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "nr-boseong-cho-christmas-cello-show-nitra",
+     "id": "nr-boseong-cho-christmas-cello-show-nitra-2",
      "title": "Boseong Cho – Christmas Cello Show",
      "date": "2026-12-19",
      "time": "",
@@ -7253,7 +7253,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "nr-filip-jancik-dokonale-vianoce-nove-zamky",
+     "id": "nr-filip-jancik-dokonale-vianoce-nove-zamky-2",
      "title": "Filip Jančík – Dokonalé Vianoce",
      "date": "2026-12-19",
      "time": "",
@@ -7266,7 +7266,7 @@
      "url": "https://www.ajdnes.sk/koncerty/nitriansky-kraj/c20-r8"
     },
     {
-     "id": "nr-richard-muller-vianoce-26-topolcany",
+     "id": "nr-richard-muller-vianoce-26-topolcany-2",
      "title": "Richard Müller – Vianoce ´26",
      "date": "2026-12-19",
      "time": "",
@@ -7279,7 +7279,7 @@
      "url": "https://www.ajdnes.sk/koncerty/19.11.2026/nitriansky-kraj/c20-r8"
     },
     {
-     "id": "za-25-vianocny-beh-zilina",
+     "id": "za-25-vianocny-beh-zilina-2",
      "title": "25. Vianočný beh",
      "date": "2026-12-19",
      "time": "",
@@ -7292,7 +7292,7 @@
      "url": "https://www.ajdnes.sk/zilinsky-kraj/r5"
     },
     {
-     "id": "za-hoten-toten-zaverecna-26-host-jb-zilina",
+     "id": "za-hoten-toten-zaverecna-26-host-jb-zilina-2",
      "title": "Hoten Toten – Záverečná 26 + hosť JB",
      "date": "2026-12-19",
      "time": "",
@@ -7305,7 +7305,7 @@
      "url": "https://www.ajdnes.sk/zilinsky-kraj/r5"
     },
     {
-     "id": "za-otvorenie-zimnej-sezony-2026-2027-oscadnica",
+     "id": "za-otvorenie-zimnej-sezony-2026-2027-oscadnica-2",
      "title": "Otvorenie zimnej sezóny 2026/2027",
      "date": "2026-12-19",
      "time": "",
@@ -7318,7 +7318,7 @@
      "url": "https://www.ajdnes.sk/zilinsky-kraj/r5"
     },
     {
-     "id": "za-advent-ocami-opernych-solistov-snd-vrutky",
+     "id": "za-advent-ocami-opernych-solistov-snd-vrutky-2",
      "title": "Advent očami operných sólistov SND",
      "date": "2026-12-19",
      "time": "",
@@ -7331,7 +7331,7 @@
      "url": "https://www.ajdnes.sk/zilinsky-kraj/r5"
     },
     {
-     "id": "za-vianocne-koncerty-fragile-robo-opatovsky-zilina",
+     "id": "za-vianocne-koncerty-fragile-robo-opatovsky-zilina-2",
      "title": "Vianočné koncerty Fragile & Robo Opatovský",
      "date": "2026-12-19",
      "time": "",
@@ -7344,7 +7344,7 @@
      "url": "https://www.ajdnes.sk/zilina/t2926"
     },
     {
-     "id": "za-ludovit-kasuba-martina-kreibich-vianocny-tapesovo",
+     "id": "za-ludovit-kasuba-martina-kreibich-vianocny-tapesovo-2",
      "title": "Ľudovít Kašuba & Martina Kreibich – vianočný koncert",
      "date": "2026-12-19",
      "time": "",
@@ -7357,7 +7357,7 @@
      "url": "https://www.ajdnes.sk/sihelne/t1245"
     },
     {
-     "id": "bb-vianocne-trhy-na-ski-cierny-balog-cierny-balog",
+     "id": "bb-vianocne-trhy-na-ski-cierny-balog-cierny-balog-2",
      "title": "Vianočné trhy na SKI Čierny Balog",
      "date": "2026-12-19",
      "time": "",
@@ -7370,7 +7370,7 @@
      "url": "https://www.ajdnes.sk/predajna/t223"
     },
     {
-     "id": "bb-tancovacka-v-zahrade-otec-mirec-tess-ras-banska-bystrica",
+     "id": "bb-tancovacka-v-zahrade-otec-mirec-tess-ras-banska-bystrica-2",
      "title": "Tancovačka v Záhrade – Otec Mirec, Tess, Rasta b2b Helfarines",
      "date": "2026-12-19",
      "time": "",
@@ -7383,7 +7383,7 @@
      "url": "https://www.ajdnes.sk/banska-bystrica/t46"
     },
     {
-     "id": "po-najkrajsie-vianoce-s-kollarovcami-presov",
+     "id": "po-najkrajsie-vianoce-s-kollarovcami-presov-2",
      "title": "Najkrajšie Vianoce s Kollárovcami",
      "date": "2026-12-19",
      "time": "",
@@ -7396,7 +7396,7 @@
      "url": "https://www.ajdnes.sk/presov/t1612"
     },
     {
-     "id": "po-rollandaci3jo-srdce-vychodu-tour-bardejov",
+     "id": "po-rollandaci3jo-srdce-vychodu-tour-bardejov-2",
      "title": "RoLLanďaci3JO – Srdce východu tour",
      "date": "2026-12-19",
      "time": "",
@@ -7409,7 +7409,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "ke-travelkovo-vianocne-dobrodruzstvo-kosice",
+     "id": "ke-travelkovo-vianocne-dobrodruzstvo-kosice-2",
      "title": "Travelkovo – vianočné dobrodružstvo",
      "date": "2026-12-19",
      "time": "",
@@ -7422,7 +7422,7 @@
      "url": "https://www.ajdnes.sk/kosice/t685"
     },
     {
-     "id": "nr-slovenske-ladove-kralovstvo-nitra",
+     "id": "nr-slovenske-ladove-kralovstvo-nitra-2",
      "title": "Slovenské ľadové kráľovstvo",
      "date": "2026-12-20",
      "time": "15:00",
@@ -7435,7 +7435,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "ke-dievcatko-so-zapalkami-kosice",
+     "id": "ke-dievcatko-so-zapalkami-kosice-2",
      "title": "Dievčatko so zápalkami",
      "date": "2026-12-20",
      "time": "17:00",
@@ -7448,7 +7448,7 @@
      "url": "https://static.kosice.sk/files/manual/noviny/vianoce2026_program.pdf"
     },
     {
-     "id": "ke-maria-cirova-moje-vianoce-kosice",
+     "id": "ke-maria-cirova-moje-vianoce-kosice-2",
      "title": "Mária Čírová – Moje Vianoce",
      "date": "2026-12-20",
      "time": "19:00",
@@ -7461,7 +7461,7 @@
      "url": "https://www.livemusic.sk/koncerty-kosice"
     },
     {
-     "id": "ba-spievankovo-svetlo-vianoc-bratislava",
+     "id": "ba-spievankovo-svetlo-vianoc-bratislava-2",
      "title": "Spievankovo – Svetlo Vianoc",
      "date": "2026-12-20",
      "time": "",
@@ -7474,7 +7474,7 @@
      "url": "https://www.ajdnes.sk/pre-deti/bratislavsky-kraj/c22-r4"
     },
     {
-     "id": "tt-diverso-vianocny-beneficny-koncert-trnava",
+     "id": "tt-diverso-vianocny-beneficny-koncert-trnava-2",
      "title": "DIVERSO – vianočný benefičný koncert",
      "date": "2026-12-20",
      "time": "",
@@ -7487,7 +7487,7 @@
      "url": "https://www.ajdnes.sk/trnava/t2559"
     },
     {
-     "id": "tt-vianocne-koncerty-zuzany-maurery-trnava",
+     "id": "tt-vianocne-koncerty-zuzany-maurery-trnava-2",
      "title": "Vianočné koncerty Zuzany Mauréry",
      "date": "2026-12-20",
      "time": "",
@@ -7500,7 +7500,7 @@
      "url": "https://www.ajdnes.sk/trnava/t2559"
     },
     {
-     "id": "tn-vianocne-koncerty-fragile-robo-opatovsky-trencin",
+     "id": "tn-vianocne-koncerty-fragile-robo-opatovsky-trencin-2",
      "title": "Vianočné koncerty Fragile & Robo Opatovský",
      "date": "2026-12-20",
      "time": "",
@@ -7513,7 +7513,7 @@
      "url": "https://www.ajdnes.sk/trencin/t2519"
     },
     {
-     "id": "nr-pod-tvorit-vo-vianocnom-mestecku-nitra",
+     "id": "nr-pod-tvorit-vo-vianocnom-mestecku-nitra-2",
      "title": "Poď tvoriť vo vianočnom mestečku",
      "date": "2026-12-20",
      "time": "",
@@ -7526,7 +7526,7 @@
      "url": "https://www.ajdnes.sk/nitra/t1285"
     },
     {
-     "id": "bb-malvy-ensemble-noc-pred-vianocami-banska-bystrica",
+     "id": "bb-malvy-ensemble-noc-pred-vianocami-banska-bystrica-2",
      "title": "Malvy Ensemble: Noc pred Vianocami",
      "date": "2026-12-20",
      "time": "",
@@ -7539,7 +7539,7 @@
      "url": "https://www.ajdnes.sk/banska-bystrica/t46"
     },
     {
-     "id": "po-simona-ticha-noc-presov",
+     "id": "po-simona-ticha-noc-presov-2",
      "title": "Simona – Tichá noc",
      "date": "2026-12-20",
      "time": "",
@@ -7552,7 +7552,7 @@
      "url": "https://www.ajdnes.sk/presov/t1612"
     },
     {
-     "id": "po-divadlo-bez-masky-threeema-presov",
+     "id": "po-divadlo-bez-masky-threeema-presov-2",
      "title": "Divadlo bez masky / Threeema",
      "date": "2026-12-20",
      "time": "",
@@ -7565,7 +7565,7 @@
      "url": "https://www.ajdnes.sk/presov/t1612"
     },
     {
-     "id": "po-vianocny-koncert-bardejov-bardejov",
+     "id": "po-vianocny-koncert-bardejov-bardejov-2",
      "title": "Vianočný koncert Bardejov",
      "date": "2026-12-20",
      "time": "",
@@ -7578,7 +7578,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "po-katarina-nadaska-magicke-obrady-stridzic-levoca",
+     "id": "po-katarina-nadaska-magicke-obrady-stridzic-levoca-2",
      "title": "Katarína Nádaská – Magické obrady stridžích dní, Advent a Vianoce",
      "date": "2026-12-20",
      "time": "",
@@ -7591,7 +7591,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "po-scedryj-vecur-vranov-nad-toplou",
+     "id": "po-scedryj-vecur-vranov-nad-toplou-2",
      "title": "Ščedryj večur",
      "date": "2026-12-20",
      "time": "",
@@ -7604,7 +7604,7 @@
      "url": "https://www.ajdnes.sk/presovsky-kraj/r3"
     },
     {
-     "id": "za-martin-chodur-koncert-rajec",
+     "id": "za-martin-chodur-koncert-rajec-2",
      "title": "Martin Chodúr – koncert",
      "date": "2026-12-20",
      "time": "",
